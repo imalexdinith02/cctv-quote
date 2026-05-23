@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — DPCoreXLanka CCTV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body class="app-shell">
+  <div class="login-page">
+    <div class="card login-card reveal-on-scroll revealed">
+      <div class="login-logo-wrap">
+        <img id="loginLogo" class="login-logo" alt="DPCoreXLanka" src="/assets/1.jpg">
+      </div>
+      <h1>DPCoreXLanka</h1>
+      <p class="sub">Professional CCTV Quotation System</p>
+
+      <div id="error" class="error-msg hidden"></div>
+
+      <form id="loginForm">
+        <div class="field">
+          <label class="label" for="username">Username</label>
+          <input class="input" type="text" id="username" name="username" required autocomplete="username" placeholder="Enter username">
+        </div>
+        <div class="field">
+          <label class="label" for="password">Password</label>
+          <input class="input" type="password" id="password" name="password" required autocomplete="current-password" placeholder="Enter password">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:10px;padding:15px" id="submitBtn">
+          Sign in
+        </button>
+      </form>
+    </div>
+  </div>
+  <script src="/js/ui.js"></script>
+  <script src="/js/api.js"></script>
+  <script>
+    loadBrandLogo(document.getElementById('loginLogo'));
+
+    checkAuth().then(user => {
+      if (user) window.location.href = user.role === 'admin' ? '/admin' : '/quote';
+    });
+
+    document.getElementById('loginForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const err = document.getElementById('error');
+      const btn = document.getElementById('submitBtn');
+      err.classList.add('hidden');
+      btn.disabled = true;
+      btn.textContent = 'Signing in...';
+      try {
+        const { user } = await api('/api/auth/login', {
+          method: 'POST',
+          body: JSON.stringify({
+            username: document.getElementById('username').value,
+            password: document.getElementById('password').value,
+          }),
+        });
+        window.location.href = user.role === 'admin' ? '/admin' : '/quote';
+      } catch (ex) {
+        err.textContent = ex.message;
+        err.classList.remove('hidden');
+        btn.disabled = false;
+        btn.textContent = 'Sign in';
+      }
+    });
+  </script>
+</body>
+</html>

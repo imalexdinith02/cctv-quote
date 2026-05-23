@@ -1,0 +1,145 @@
+{
+  "company": {
+    "name": "DPCoreXLanka",
+    "tagline": "Professional CCTV Solutions",
+    "currency": "LKR"
+  },
+  "categories": [
+    {
+      "id": "hikvision-cameras",
+      "name": "HikVision Cameras",
+      "items": [
+        { "id": "hk-cv-bullet", "name": "HikVision 2MP ColourVU Mini Bullet", "price": 10500 },
+        { "id": "hk-cv-dome", "name": "HikVision 2MP ColourVU Dome", "price": 9500 },
+        { "id": "hk-thd-bullet", "name": "HikVision 2MP Turbo HD Mini Bullet", "price": 7500 },
+        { "id": "hk-thd-dome", "name": "HikVision 2MP Turbo HD Dome", "price": 7400 }
+      ]
+    },
+    {
+      "id": "hikvision-dvr",
+      "name": "HikVision DVRs",
+      "items": [
+        { "id": "dvr-128ch", "name": "DVR 128CH HikVision TurboHD", "price": null },
+        { "id": "dvr-64ch", "name": "DVR 64CH HikVision TurboHD", "price": null },
+        { "id": "dvr-32ch", "name": "DVR 32CH HikVision TurboHD", "price": null },
+        { "id": "dvr-16ch", "name": "DVR 16CH HikVision TurboHD", "price": null },
+        { "id": "dvr-8ch", "name": "DVR 8CH HikVision TurboHD", "price": 16500 },
+        { "id": "dvr-4ch", "name": "DVR 4CH HikVision TurboHD", "price": null }
+      ]
+    },
+    {
+      "id": "icsee-wireless",
+      "name": "ICSee Wireless & NVRs",
+      "items": [
+        { "id": "icsee-6mp", "name": "ICSee Wireless Camera 6MP Dual Lens", "price": 6500 },
+        { "id": "nvr-display-8ch", "name": "Display NVR 8CH WiFi Wireless", "price": 20500 },
+        { "id": "nvr-8ch", "name": "NVR 8CH WiFi Wireless", "price": 10500 }
+      ]
+    },
+    {
+      "id": "icsee-packages",
+      "name": "ICSee Camera Packages",
+      "items": [
+        { "id": "pkg-8cam", "name": "ICSee Wireless Camera 8 Camera Package", "price": 60900 },
+        { "id": "pkg-6cam", "name": "ICSee Wireless Camera 6 Camera Package", "price": 51000 },
+        { "id": "pkg-4cam", "name": "ICSee Wireless Camera 4 Camera Package", "price": 40900 },
+        { "id": "pkg-2cam", "name": "ICSee Wireless Camera 2 Camera Package", "price": 30000 },
+        { "id": "pkg-8cam-display", "name": "ICSee Wireless Camera 8 Camera Package Display NVR", "price": 70000 },
+        { "id": "pkg-6cam-display", "name": "ICSee Wireless Camera 6 Camera Package Display NVR", "price": 60000 },
+        { "id": "pkg-4cam-display", "name": "ICSee Wireless Camera 4 Camera Package Display NVR", "price": 50000 },
+        { "id": "pkg-2cam-display", "name": "ICSee Wireless Camera 2 Camera Package Display NVR", "price": 39000 }
+      ]
+    },
+    {
+      "id": "ezviz",
+      "name": "EZViz Products",
+      "items": [
+        { "id": "ezviz-outdoor", "name": "EZViz Wireless Outdoor Camera", "price": 20500 },
+        { "id": "ezviz-nvr", "name": "EZViz Wireless NVR", "price": 22500 }
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Power Supply",
+      "items": [
+        { "id": "psu", "name": "Power Supply Unit", "price": 450 }
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "Hard Drives — WD Purple",
+      "items": [
+        { "id": "hdd-3tb", "name": "HDD 3TB WD Purple Series", "price": 20500 },
+        { "id": "hdd-2tb", "name": "HDD 2TB WD Purple Series", "price": 15500 },
+        { "id": "hdd-1tb", "name": "HDD 1TB WD Purple Series", "price": 11500 },
+        { "id": "hdd-500gb", "name": "HDD 500GB WD Purple Series", "price": 5500 },
+        { "id": "mini-hdd-1tb", "name": "Mini HDD 1TB WD Purple Series", "price": 10500 },
+        { "id": "mini-hdd-500gb", "name": "Mini HDD 500GB WD Purple Series", "price": 6750 }
+      ]
+    },
+    {
+      "id": "accessories",
+      "name": "Installation Accessories & Monitors",
+      "items": [
+        { "id": "bnc", "name": "BNC A Grade", "price": 200 },
+        { "id": "cable-3c2v", "name": "3C2V Cable 100m", "price": 5500 },
+        { "id": "tt-wire", "name": "TT Wire 100m", "price": 8500 },
+        { "id": "dvr-cabin", "name": "3U DVR Cabin", "price": 3500 },
+        { "id": "bracket", "name": "Camera Bracket", "price": 1100 },
+        { "id": "monitor-22", "name": "Monitor 22\"", "price": 24000 },
+        { "id": "monitor-19", "name": "Monitor 19.5\"", "price": 20000 },
+        { "id": "hdmi-5m", "name": "HDMI Cable 5m", "price": 1000 }
+      ]
+    },
+    {
+      "id": "conduit",
+      "name": "Conduits & Fittings",
+      "items": [
+        { "id": "conduit-1", "name": "1\" Conduit", "price": 210 },
+        { "id": "conduit-34", "name": "3/4\" Conduit", "price": 200 },
+        { "id": "conduit-12", "name": "1/2\" Conduit", "price": 190 },
+        { "id": "conn-1", "name": "1\" Conduit Connectors", "price": 10 },
+        { "id": "conn-34", "name": "3/4\" Conduit Connectors", "price": 8 },
+        { "id": "conn-12", "name": "1/2\" Conduit Connectors", "price": 7 },
+        { "id": "bend-1", "name": "1\" Conduit Bend", "price": 30 },
+        { "id": "bend-34", "name": "3/4\" Conduit Bend", "price": 25 },
+        { "id": "bend-12", "name": "1/2\" Conduit Bend", "price": 20 },
+        { "id": "tsplit-1", "name": "1\" Conduit T Splitter", "price": 30 },
+        { "id": "tsplit-34", "name": "3/4\" Conduit T Splitter", "price": 25 },
+        { "id": "tsplit-12", "name": "1/2\" Conduit T Splitter", "price": 20 },
+        { "id": "clip-1", "name": "1\" Conduit Clips", "price": 10 },
+        { "id": "clip-34", "name": "3/4\" Conduit Clips", "price": 8 },
+        { "id": "clip-12", "name": "1/2\" Conduit Clips", "price": 7 }
+      ]
+    },
+    {
+      "id": "trucking",
+      "name": "Wire Plastic Trucking",
+      "items": [
+        { "id": "truck-1", "name": "1\" Wire Plastic Trucking", "price": 450 },
+        { "id": "truck-34", "name": "3/4\" Wire Plastic Trucking", "price": 400 },
+        { "id": "truck-12", "name": "1/2\" Wire Plastic Trucking", "price": 350 }
+      ]
+    },
+    {
+      "id": "flex-conduit",
+      "name": "Flexible Conduit",
+      "items": [
+        { "id": "flex-1", "name": "1\" Flexible Conduit 1m", "price": 150 },
+        { "id": "flex-34", "name": "3/4\" Flexible Conduit 1m", "price": 130 },
+        { "id": "flex-12", "name": "1/2\" Flexible Conduit 1m", "price": 110 }
+      ]
+    },
+    {
+      "id": "hardware",
+      "name": "Hardware & Consumables",
+      "items": [
+        { "id": "wall-plugs", "name": "S6 Wall Plugs", "price": 6 },
+        { "id": "screws", "name": "Screws", "price": 10 },
+        { "id": "masonry-nails", "name": "Masonry Nails", "price": 20 },
+        { "id": "wire-conn", "name": "Wire Connectors", "price": 30 },
+        { "id": "zip-ties", "name": "Zip Ties", "price": 20 }
+      ]
+    }
+  ]
+}

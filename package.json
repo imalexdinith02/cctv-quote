@@ -1,0 +1,22 @@
+{
+  "name": "cctv-quote-system",
+  "version": "2.0.0",
+  "description": "CCTV Quotation System — DPCoreXLanka",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node db/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.7.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-session": "^1.18.1",
+    "html2pdf.js": "^0.14.0",
+    "multer": "^2.1.1",
+    "pdfkit": "^0.18.0",
+    "sharp": "^0.34.5"
+  }
+}
